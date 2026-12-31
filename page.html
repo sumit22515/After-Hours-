@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>After Hours • Campus Nights</title><style>/*style*/</style></head>
+<body>
+<canvas id="world" aria-label="Campus game. Use WASD to walk and drag to look around."></canvas><div id="vignette"></div>
+<div id="labels"></div>
+<header>
+<div id="brand"><svg width="44" height="44" viewBox="0 0 48 48" fill="currentColor"><path d="M28 4a20 20 0 1 0 16 27A17 17 0 0 1 28 4"/><path d="M35 4l2.6 8.2L46 15l-8.4 2.8L35 26l-2.7-8.2L24 15l8.3-2.8zM21 21l1.3 3.8L26 26l-3.7 1.3L21 31l-1.2-3.7L16 26l3.8-1.2z"/></svg><div>AFTER<span> HOURS</span></div></div>
+<div id="clock" class="glass"><i data-lucide="moon-star"></i><strong id="time">09:40 PM</strong><span></span><i data-lucide="map-pin"></i><b id="place">Central Quad</b></div>
+<nav><button class="primary" id="invite"><i data-lucide="users"></i><span>Invite friends</span></button><button class="circle glass" id="journal" title="Story journal (J)" aria-label="Story journal"><i data-lucide="notebook-pen"></i></button><button class="circle glass" id="settings" title="Game menu (Esc)" aria-label="Game menu"><i data-lucide="settings"></i></button></nav>
+</header>
+<button id="mission" class="glass" aria-label="Open mission details"><div class="line"><i data-lucide="scan-line"></i> <span id="missionNo">MISSION 01</span><span class="grow"></span><span id="score">0 PTS</span></div><h1 id="title">Find a hangout</h1><div id="brief">Reach a rooftop or a hidden spot without getting caught.</div><div id="progress"><em></em><em></em><em></em><em></em></div></button>
+<button id="radar" title="Campus map (M)" aria-label="Campus map"><canvas id="mini" width="400" height="400"></canvas><kbd>M</kbd></button>
+<div id="chatbox"><div id="chatlines"></div><div class="row"><button class="glass" id="chat"><i data-lucide="message-circle"></i><span>Chat with crew</span><kbd>Enter</kbd></button><button id="record" class="circle glass" title="Voice memories" aria-label="Voice memories"><i data-lucide="mic"></i></button></div></div>
+<div id="hint"></div><div id="toast" role="status"></div>
+<div id="controls"><span><kbd>WASD</kbd> Move</span><span><i data-lucide="mouse"></i> Drag to look</span><span><kbd>Shift</kbd> Run</span><span><kbd>C</kbd> Crouch</span><span><kbd>E</kbd> Use</span></div>
+<div id="stealth" class="glass"><i data-lucide="eye-off"></i><div><strong id="risk">Unseen</strong><div id="meter"><div></div></div></div></div>
+<div id="touch"><div id="joystick"><span></span></div><button id="duck" class="glass circle" aria-label="Crouch"><i data-lucide="arrow-down-to-line"></i></button><button id="run" class="glass circle" aria-label="Run"><i data-lucide="footprints"></i></button></div>
+<div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true" aria-labelledby="paneltitle"><div class="row"><div class="grow"><div id="eyebrow"></div><h2 id="paneltitle"></h2></div><button class="circle" id="close" aria-label="Close"><i data-lucide="x"></i></button></div><div id="content"></div></section></div>
+<div id="loading">AFTER HOURS</div>
+<script>/*script*/</script></body></html>
